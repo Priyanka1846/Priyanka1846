@@ -24,7 +24,7 @@ A system to track and manage expired/returned medicines efficiently.
 * Built using: Flask, SQLite
 * Focus: Transparency, traceability, and waste reduction
 
-👉 [View Project]([https://pharma-reverse-logistics-tracker-production.up.railway.app/](https://pharma-reverse-logistics-tracker.vercel.app/))
+👉 [View Project]((https://pharma-reverse-logistics-tracker.vercel.app/))
 
 ---
 
