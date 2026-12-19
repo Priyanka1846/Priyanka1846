@@ -40,7 +40,7 @@ A system designed to track returned and expired pharmaceutical products througho
 
 - Focus: Transparency, traceability and pharmaceutical waste management
 
-👉 [View Project](https://github.com/Priyanka1846/Pharma-Reverse-Logistics-Tracker)
+👉 [View Project](https://github.com/Priyanka1846/Pharma-Reverse-Logistics-Tracker-)
 
 🌐 [Live Demo](https://pharma-reverse-logistics-tracker.vercel.app/)
 
