@@ -49,16 +49,13 @@ A system designed to track returned and expired pharmaceutical products througho
 🛠️ Technical Skills
 
 Programming Languages:
-Python | Java | C | SQL
+Python | Java | C
 
 AI & Data Science:
 Machine Learning | Deep Learning | Computer Vision | Data Analysis
 
-Web & Backend Development:
-Flask | REST APIs | SQLite | HTML | CSS | JavaScript
-
 Tools & Platforms:
-Git | GitHub | Postman | Streamlit | Tableau | Excel
+Git | GitHub | Tableau | Excel
 
 ---
 
